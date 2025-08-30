@@ -1,0 +1,5 @@
+# Ignore object files with
+# extension `*.o' in `bin/'
+# directory tree anywhere
+# within the repository
+**/bin/*.o
